@@ -1,0 +1,7 @@
+# Only the pages and their pictures belong here.
+*
+!*/
+!.gitignore
+!LICENSE
+!*.md
+!images/**/*.jpg
