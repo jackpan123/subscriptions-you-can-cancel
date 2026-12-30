@@ -28,11 +28,11 @@ If you don’t pay for an agent yet, don’t start just for one of these jobs. C
 | [A chart that moves](#a-chart-that-moves) | Infogram Pro $25 a month | [Flourish](https://flourish.studio/pricing/), [Remotion](https://www.remotion.dev) |
 | [A video that explains code](#a-video-that-explains-code) | Snappify Starter $8 a month | [Snappify](https://snappify.com/pricing), [Carbon](https://carbon.now.sh) |
 | [A landing page](#a-landing-page) | Durable Launch $25 a month | [prompt for a landing page](prompts/landing-page.md), [Carrd](https://carrd.com) |
-| [A portfolio](#a-portfolio) | Carbonmade Beginner $9.99 a month | [Carrd](https://carrd.com) |
+| [A portfolio](#a-portfolio) | Carbonmade Beginner $9.99 a month | [prompt for a portfolio](prompts/portfolio.md), [Carrd](https://carrd.com) |
 | [App Store screenshots](#app-store-screenshots) | AppLaunchpad Pro $15 a month | [frameit](https://docs.fastlane.tools/actions/frameit/), [AppScreens](https://appscreens.com/pricing) |
 | [An architecture diagram](#an-architecture-diagram) | Eraser Business $60 a month | [prompt for a diagram](prompts/architecture-diagram.md), [our free skill](https://github.com/jackpan123/architecture-diagram-skill), [Mermaid](https://github.com/mermaid-js/mermaid) |
-| [An invoice](#an-invoice) | Invoice Home $9 a month in the United States | [Zoho Invoice](https://www.zoho.com/invoice/pricing/) |
-| [A menu for a restaurant](#a-menu-for-a-restaurant) | iMenuPro $16 a month | [LibreOffice](https://www.libreoffice.org) |
+| [An invoice](#an-invoice) | Invoice Home $9 a month in the United States | [prompt for an invoice](prompts/invoice.md), [Zoho Invoice](https://www.zoho.com/invoice/pricing/) |
+| [A menu for a restaurant](#a-menu-for-a-restaurant) | iMenuPro $16 a month | [prompt for a menu](prompts/restaurant-menu.md), [LibreOffice](https://www.libreoffice.org) |
 | [Certificates for a course](#certificates-for-a-course) | SimpleCert Basic $19 a month | [LibreOffice](https://help.libreoffice.org/latest/en-US/text/swriter/guide/form_letters_main.html), [SimpleCert](https://simplecert.net/pricing/) |
 
 ## Slides and documents
@@ -263,6 +263,7 @@ If you don’t pay for an agent yet, don’t start just for one of these jobs. C
 
 **Free:**
 
+- [Our prompt for a portfolio](prompts/portfolio.md) made a website from a folder of four posters in three and a half minutes. The picture for shared links needed the address put in.
 - [Carrd](https://carrd.com): free for up to three pages, with hosting and “Made with Carrd” at the end.
 
 <p><img src="images/portfolio-site.jpg" alt="The portfolio of a poster designer, on a desktop and on a phone" width="560"></p>
@@ -312,6 +313,7 @@ If you don’t pay for an agent yet, don’t start just for one of these jobs. C
 
 **Free:**
 
+- [Our prompt for an invoice](prompts/invoice.md) made a PDF in two and a half minutes and let a script do the sums. The next invoice took 25 seconds. It sends nothing for you.
 - [Zoho Invoice](https://www.zoho.com/invoice/pricing/): free for up to 500 invoices a year and two people, with its name on them. It also takes payments and sends reminders.
 
 <p><img src="images/invoice-maker.jpg" alt="The same invoice in three designs" width="560"></p>
@@ -326,6 +328,7 @@ If you don’t pay for an agent yet, don’t start just for one of these jobs. C
 
 **Free:**
 
+- [Our prompt for a menu](prompts/restaurant-menu.md) made a page to print and one for phones in two minutes, and compared every price with our list. It looks plain.
 - [LibreOffice](https://www.libreoffice.org): open source. Enough for a plain menu in two columns, if you do the layout yourself.
 
 <p><img src="images/restaurant-menu.jpg" alt="The menu of an Italian restaurant in three designs: cream with a frame, white on red, and hand-drawn letters" width="560"></p>
@@ -362,6 +365,9 @@ Tested, free, and yours to change. Each page has the prompt, every page of the f
 - [A carousel for LinkedIn and Instagram](prompts/carousel.md): ten slides, a PDF for LinkedIn, captions and alt text. A little over 2 minutes.
 - [A YouTube thumbnail](prompts/youtube-thumbnail.md): three different ideas to test, without an image generator. 73 seconds.
 - [A landing page](prompts/landing-page.md): one HTML file with the text written. 96 seconds.
+- [A portfolio website](prompts/portfolio.md): a folder for any web host, from your pictures and notes. Under 4 minutes.
+- [An invoice](prompts/invoice.md): a PDF, with the sums done by a script. Under 3 minutes.
+- [A menu for a restaurant](prompts/restaurant-menu.md): a page to print and a page for phones, with every price compared. 2 minutes.
 - [An architecture diagram](prompts/architecture-diagram.md): drawn from your code, with the file behind every arrow. 70 seconds.
 
 They name no product, so you can paste them into any agent that can save files and run code. We ran them in Claude Code only. In a chat app, paste your text under the prompt. Which files you get depends on the app and your plan.
