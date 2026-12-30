@@ -6,7 +6,7 @@ An AI agent such as Claude Code, Codex or Cursor can do jobs that other tools ch
 
 *All of this came from the [free prompts](#the-prompts) below. First results, not edited.*
 
-**Who writes this:** [SkillTryout](https://skilltryout.com/?utm_source=github). We sell skills for AI agents, and every job below shows one of ours, marked as paid. The free ways come first, and you need nothing from us to use them. We ran the prompts ourselves. We haven’t used the other tools: their prices and limits are from their own pages, read on 29 December 2026, and on 27 December for Gamma and Piktochart.
+**Who writes this:** [SkillTryout](https://skilltryout.com/?utm_source=github). We sell skills for AI agents, and every job below shows one of ours, marked as paid. The free ways come first, and you need nothing from us to use them. We ran the prompts ourselves. We haven’t used the other tools: their prices and limits are from their own pages, read on 29 December 2026, on 27 December for Gamma and Piktochart, and on 30 December for AutoClip.
 
 If you don’t pay for an agent yet, don’t start just for one of these jobs. Claude Pro, for example, costs $20 a month.
 
@@ -23,6 +23,7 @@ If you don’t pay for an agent yet, don’t start just for one of these jobs. C
 | [A poster for an event](#a-poster-for-an-event) | PosterMyWall Premium $13 a month | [PosterMyWall](https://www.postermywall.com/index.php/premium) |
 | [A poster from figures](#a-poster-from-figures) | Piktochart Pro $15 a month | [Datawrapper](https://www.datawrapper.de/pricing), [Venngage](https://venngage.com/pricing) |
 | [A designed newsletter](#a-designed-newsletter) | Stripo Basic $20 a month | [MJML](https://mjml.io), [Stripo](https://stripo.email/pricing/), [RGE Studio](https://reallygoodemails.com/pricing) |
+| [Short clips from a long video](#short-clips-from-a-long-video) | OpusClip Starter $15 a month | [prompt for clips](prompts/clips.md), [AutoClip](https://github.com/zhouxiaoka/autoclip), [OpusClip](https://www.opus.pro/pricing), [Vizard](https://vizard.ai/pricing) |
 | [A video of moving words](#a-video-of-moving-words) | Jitter Pro $19 a month | [Jitter](https://jitter.video/pricing/), [Remotion](https://www.remotion.dev) |
 | [A chart that moves](#a-chart-that-moves) | Infogram Pro $25 a month | [Flourish](https://flourish.studio/pricing/), [Remotion](https://www.remotion.dev) |
 | [A video that explains code](#a-video-that-explains-code) | Snappify Starter $8 a month | [Snappify](https://snappify.com/pricing), [Carbon](https://carbon.now.sh) |
@@ -174,6 +175,25 @@ If you don’t pay for an agent yet, don’t start just for one of these jobs. C
 **Keep paying if** you like to build emails with the mouse, or test them in many email programs before you send.
 
 ## Video
+
+### Short clips from a long video
+
+**People pay:** OpusClip Starter $15 a month, Submagic Starter $19, Klap Basic $29.
+
+**Free:**
+
+- [Our prompt for clips](prompts/clips.md) cut five upright clips with captions out of a podcast of 27 minutes, on our own computer and without a watermark. It took 24 minutes. You need two free programs, and three headlines sit so high that an app can cover them.
+- [AutoClip](https://github.com/zhouxiaoka/autoclip): open source, an app for Mac and Windows that cuts on your computer. You connect an AI service with a key of your own, or run a model yourself.
+- [OpusClip’s free plan](https://www.opus.pro/pricing): 60 credits a month. The clips are upright, carry a watermark and can be downloaded for three days.
+- [Vizard’s free plan](https://vizard.ai/pricing): 60 credits a month. The clips have 720p and a watermark, and are kept for three days.
+
+<p><img src="images/long-video-to-shorts.jpg" alt="One sentence about a podcast of 27 minutes, and below it the five upright clips that came out of it" width="560"></p>
+
+*Made with [Long Video to Shorts](https://skilltryout.com/store/long-video-to-shorts?utm_source=github), our paid skill ($13.99 once). You type: “Use the long-video-to-shorts skill. Make [5] clips for [TikTok, Reels and Shorts] from [podcast-episode-12.mp4].”*
+
+<sub>The original video, which the skill cut, cropped and captioned: [“Swimming around the world in 500 days”, Rotary Expo2020](https://commons.wikimedia.org/wiki/File:Swimming_around_the_world_in_500_days_-_Martin_Strel_-_Rotary_in_Action_Podcast_-_David_Royce.webm), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).</sub>
+
+**Keep paying if** you want the clips posted for you, or there is little talk in your videos. OpusClip Pro also looks at the picture.
 
 ### A video of moving words
 
@@ -334,6 +354,7 @@ If you don’t pay for an agent yet, don’t start just for one of these jobs. C
 Tested, free, and yours to change. Each page has the prompt, every page of the first result, and what was wrong with it.
 
 - [A PowerPoint presentation](prompts/presentation.md): ten slides with sources, charts you can edit and speaker notes. 7 minutes.
+- [Clips from a long video](prompts/clips.md): five upright clips with captions from a podcast of 27 minutes, on your own computer. 24 minutes.
 - [A pitch deck for investors](prompts/pitch-deck.md): twelve slides from your notes, and the questions investors will ask. Under 3 minutes.
 - [An ebook from an article](prompts/ebook.md): a PDF and an EPUB, with the chart drawn again. Under 5 minutes.
 - [A business plan for the bank](prompts/business-plan.md): a Word file of ten pages with real competitors and three years of figures. Under 6 minutes.
@@ -361,4 +382,4 @@ Do you know a better free way? Is a price out of date? [Open an issue](../../iss
 
 ## Licence
 
-[MIT](LICENSE). The ebook and the slides about food retell [an article by Hannah Ritchie, Our World in Data](https://ourworldindata.org/food-choice-vs-eating-local), [CC BY](https://creativecommons.org/licenses/by/4.0/). The names of the tools belong to their companies. None of them has anything to do with this page.
+[MIT](LICENSE). The ebook and the slides about food retell [an article by Hannah Ritchie, Our World in Data](https://ourworldindata.org/food-choice-vs-eating-local), [CC BY](https://creativecommons.org/licenses/by/4.0/). The clips are from [a podcast by Rotary Expo2020](https://commons.wikimedia.org/wiki/File:Swimming_around_the_world_in_500_days_-_Martin_Strel_-_Rotary_in_Action_Podcast_-_David_Royce.webm), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). The names of the tools belong to their companies. None of them has anything to do with this page.
